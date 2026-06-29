@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "GL-CARD-001",
+    "title": "Secondary prevention after myocardial infarction",
+    "specialty": "cardiology",
+    "text": "For secondary prevention post-MI, high-intensity statin therapy is recommended unless contraindicated. If LDL-C remains above target despite maximally tolerated statin, consider adding ezetimibe, and for very high-risk patients consider PCSK9 inhibitor therapy. Beta-blockers and ACE inhibitor or ARB are generally recommended in the absence of contraindications."
+  },
+  {
+    "source_id": "GL-CARD-002",
+    "title": "Heart failure congestion management",
+    "specialty": "cardiology",
+    "text": "In symptomatic volume overload, optimize loop diuretic dosing and assess adherence, sodium intake, and renal function. If persistent congestion, consider sequential nephron blockade with careful electrolyte monitoring. Track weight trend, blood pressure, creatinine, potassium, and signs of low perfusion."
+  },
+  {
+    "source_id": "GL-ENDO-001",
+    "title": "Type 2 diabetes with chronic kidney disease",
+    "specialty": "endocrinology",
+    "text": "For type 2 diabetes with CKD, treatment should prioritize glycemic control and renal-cardiovascular protection. SGLT2 inhibitors are recommended when eGFR criteria are met. Metformin may require dose reduction or discontinuation at low eGFR thresholds. Monitor renal function, albuminuria, and hypoglycemia risk."
+  },
+  {
+    "source_id": "GL-EM-001",
+    "title": "Early sepsis recognition in adults",
+    "specialty": "emergency",
+    "text": "Potential sepsis red flags include suspected infection with altered mental status, hypotension, tachypnea, elevated lactate, and oliguria. Prompt evaluation, blood cultures before antibiotics when feasible, early antimicrobial therapy, and hemodynamic resuscitation are key. Reassess frequently for response and organ dysfunction."
+  },
+  {
+    "source_id": "GL-NEPH-001",
+    "title": "Medication safety in CKD",
+    "specialty": "nephrology",
+    "text": "In CKD, review all medications for renal dosing adjustments and nephrotoxic risk. Avoid combinations increasing hyperkalemia risk without monitoring. Follow serum creatinine and potassium after initiating or uptitrating RAAS blockers, diuretics, and other renally cleared drugs."
+  },
+  {
+    "source_id": "GL-GEN-001",
+    "title": "Clinical response framing and evidence quality",
+    "specialty": "general",
+    "text": "Clinical decision support responses should separate established evidence from assumptions, identify missing critical data, and avoid definitive recommendations when uncertainty is high. Include source attribution and suggest confirmatory clinical assessment."
+  }
+]

@@ -1,0 +1,10 @@
+faiss-cpu>=1.14.3
+langchain>=0.3.26
+langchain-community>=0.3.27
+langchain-openai>=0.3.28
+langchain-text-splitters>=0.3.8
+openai>=1.93.0
+transformers>=4.53.0
+datasets>=3.6.0
+accelerate>=1.8.1
+tiktoken>=0.9.0
